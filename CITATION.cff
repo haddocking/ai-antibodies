@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the article below."
+title: AI-antibodies
+abstract: >-
+  Material for generating and analysing HADDOCK3 input for the information-driven
+  docking of machine-learning-modelled antibodies onto their antigens.
+license: Apache-2.0
+repository-code: "https://github.com/haddocking/ai-antibodies"
+authors:
+  - given-names: Marco
+    family-names: Giulini
+  - given-names: Alexandre M. J. J.
+    family-names: Bonvin
+    affiliation: Utrecht University
+    orcid: "https://orcid.org/0000-0001-7369-1322"
+preferred-citation:
+  type: article
+  title: >-
+    Towards the accurate modelling of antibody-antigen complexes from sequence
+    using machine learning and information-driven docking
+  authors:
+    - given-names: Marco
+      family-names: Giulini
+    - given-names: Constantin
+      family-names: Schneider
+    - given-names: Daniel
+      family-names: Cutting
+    - given-names: Nikita
+      family-names: Desai
+    - given-names: Charlotte M.
+      family-names: Deane
+    - given-names: Alexandre M. J. J.
+      family-names: Bonvin
+      affiliation: Utrecht University
+      orcid: "https://orcid.org/0000-0001-7369-1322"
+  journal: Bioinformatics
+  volume: 40
+  issue: 10
+  year: 2024
+  notes: "Article btae583"
+  doi: 10.1093/bioinformatics/btae583
