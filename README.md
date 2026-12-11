@@ -2,6 +2,13 @@
 
 This is the repo with all the material for generating and analysing HADDOCK3 files for machine learning-modelled antibodies.
 
+If you use this material, please cite:
+
+> M. Giulini, C. Schneider, D. Cutting, N. Desai, C.M. Deane and A.M.J.J. Bonvin.
+> Towards the accurate modelling of antibody−antigen complexes from sequence
+> using machine learning and information-driven docking. *Bioinformatics* 40(10),
+> btae583 (2024). doi:[10.1093/bioinformatics/btae583](https://doi.org/10.1093/bioinformatics/btae583)
+
 # 1. create the environment with conda
 ```
 conda create -n aiabs python=3.10.6
